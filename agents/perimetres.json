@@ -1,0 +1,11 @@
+{
+  "_lisez-moi": "Périmètres contrôlés par scripts/verifie-perimetre-agents.mjs. Une entrée par auteur git d'agent. 'auteur' est cherché tel quel dans git log --author ; 'prefixes' et 'fichiers' sont les chemins autorisés ; 'depuis' (AAAA-MM-JJ, facultatif) ignore les commits antérieurs ; 'fichiersAvant' et 'prefixesAvant' autorisent un chemin seulement avant une date (ancien emplacement, bascule). Tenu par les coordinateurs.",
+  "perimetres": [
+    {
+      "_exemple": "Agent du rôle communication d'un projet : son dossier de projet, plus le journal de la racine en ajout.",
+      "auteur": "Exemple [Outil - Machine]",
+      "prefixes": ["projects/categorie/projet/"],
+      "fichiers": ["CHANGELOG.md"]
+    }
+  ]
+}

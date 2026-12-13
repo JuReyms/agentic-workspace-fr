@@ -1,0 +1,19 @@
+# Systèmes et éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Secrets : ne doivent jamais exister dans ce dépôt (AGENTS.md § Confidentialité)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Réglages locaux d'outils d'agents
+.claude/settings.local.json
+
+# Dépendances de scripts éventuels
+node_modules/
