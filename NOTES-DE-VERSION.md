@@ -9,6 +9,12 @@
 >
 > Pour reprendre une nouvelle version dans un workspace existant : `_guides/01-premier-demarrage.md` § Mettre à jour depuis une nouvelle version du modèle.
 
+## 0.1.1 — 16/12/2026
+
+Correctif, sans changement de règle.
+
+- **README** (`README.md`, `README.en.md`) : exemples d'outils pour « un coordinateur par outil ».
+
 ## 0.1.0 — 13/12/2026
 
 Première version publique.
