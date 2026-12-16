@@ -7,7 +7,7 @@
 ## L'idée
 
 - **Les projets ne dépendent d'aucun outil.** Chaque dossier de projet contient tout ce qu'un agent doit savoir : mission, rôles, règles, état du travail. N'importe quel agent, avec n'importe quel outil, peut le reprendre en ne lisant que ce dossier.
-- **Un coordinateur par outil.** Il installe les agents de son équipe, tient leurs fiches et leurs routines, et veille à ce que les règles communes arrivent dans chaque projet.
+- **Un coordinateur par outil** (Claude Code, Codex, OpenCode, OpenBot, Hermes, MausBot…). Il installe les agents de son équipe, tient leurs fiches et leurs routines, et veille à ce que les règles communes arrivent dans chaque projet.
 - **Plusieurs agents par projet, un par rôle.** Par exemple un rôle communication et un rôle site web : chacun écrit dans son propre dossier de travail, et ils se transmettent le travail par des fichiers de passage, avec un statut.
 - **Le propriétaire décide.** Les agents sont autonomes dans la tâche confiée ; changer le cadre, publier ou donner un accès reste une décision humaine, écrite.
 - **Rien de sensible dans le dépôt.** Il est lu par des modèles hébergés : les secrets restent dans un coffre, et une règle dit ce qui peut circuler entre agents.
