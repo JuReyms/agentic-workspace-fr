@@ -9,6 +9,22 @@
 >
 > Pour reprendre une nouvelle version dans un workspace existant : `_guides/01-premier-demarrage.md` § Mettre à jour depuis une nouvelle version du modèle.
 
+## 0.4.0 — à dater à la publication
+
+Mineure : **changer d'outil pour tout le workspace**, pas à pas. Le guide d'import savait faire passer un agent d'un outil à un autre ; il dit maintenant comment faire passer toute une équipe, ou un agent seul, sans rien perdre.
+
+### 1. `_guides/02-importer-un-agent.md` § 6 Basculer tout un outil — nouvelle section
+
+- **Pourquoi** : changer d'outil pour toute une équipe demande plus que répéter la bascule d'un agent : un ordre, la reprise des accès, la coupure des connexions de l'ancien outil, et une archive qui dise dans quel état il a été laissé. Ces étapes viennent d'une bascule réelle, menée projet par projet sur une semaine.
+- **Texte de référence** : sept étapes : le nouveau coordinateur d'abord ; les projets un par un, en commençant par un projet simple ; la pause de l'agent sortant, écrite ; les accès repris par le propriétaire ; l'ancien coordinateur en dernier, après le tri de sa mémoire ; la coupure de l'ancien outil hors du dépôt ; l'archive avec l'état à l'arrêt. Puis un contrôle. Avec un seul agent, seules les étapes 1 et 4 à 7 servent. L'en-tête du guide renvoie à ce § 6.
+- **Si ce passage a été modifié** : la section est nouvelle ; l'ajouter à la fin du guide, ou là où tu ranges tes procédures. Si tu as renommé ce guide, garde ton nom.
+
+### 2. `AGENTS.md` § Trois façons de travailler — renvoi au pas à pas
+
+- **Pourquoi** : qu'on trouve la procédure depuis la règle.
+- **Texte de référence** : la puce « Changer d'outil ou d'agent » se termine par « Pas à pas : `_guides/02-importer-un-agent.md`, § 4 pour un agent, § 6 pour tout un outil. »
+- **Si ce passage a été modifié** : ajouter ce renvoi à ta propre formulation, avec le nom de ton guide.
+
 ## 0.3.0 — 17/12/2026
 
 Mineure : **trois façons de travailler**, un seul agent, un agent par projet, ou plusieurs agents par projet. On commence simple et on change quand on veut, sans rien déplacer : seul le registre change. Le coordinateur est redéfini : celui qui aide, pas le chef des agents.

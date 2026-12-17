@@ -2,7 +2,7 @@
 
 > 🕓 Modèle agentic-workspace-fr. À relire avant le premier import.
 
-**S'adresse à : le coordinateur** qui reprend un agent qui travaillait ailleurs (autre outil, autre dossier, simple conversation au long cours), ou qui fait passer un projet d'un outil à un autre.
+**S'adresse à : le coordinateur** qui reprend un agent qui travaillait ailleurs (autre outil, autre dossier, simple conversation au long cours), ou qui fait passer un projet d'un outil à un autre. **Pour changer d'outil dans tout le workspace : § 6.**
 
 **Le principe** : ce que l'agent sait doit passer **de son outil au dossier du projet**. Ce qui reste dans l'outil se perd avec lui. Après l'import, n'importe quel agent, avec n'importe quel outil, doit pouvoir reprendre le rôle en ne recevant que le dossier.
 
@@ -54,3 +54,17 @@ L'import est réussi quand une personne ou un agent qui n'a jamais vu l'ancien o
 - De quels accès a-t-il besoin, et qui les donne ?
 
 Une question sans réponse dans le dossier est un oubli d'import : le compléter avant d'arrêter l'ancien agent.
+
+## 6. Basculer tout un outil
+
+Quand le propriétaire quitte un outil pour un autre, **c'est la bascule du § 4 répétée projet par projet**, avec trois choses en plus : l'ordre, les accès et les connexions de l'ancien outil. Compter plusieurs jours ; rien ne presse, puisque les projets ne bougent pas. **Avec un seul agent** (`AGENTS.md` § Trois façons de travailler), il n'y a pas d'agent de projet : seules les étapes 1 et 4 à 7 servent. Le nouvel agent fait une première tâche dans un projet avant que l'ancien ne s'arrête tout à fait, et les deux ne travaillent jamais en même temps.
+
+1. **Le nouveau coordinateur d'abord.** Il s'installe dans le nouvel outil (`_guides/01-premier-demarrage.md` § 3, sans refaire le reste) et prend sa ligne dans le registre. L'ancien coordinateur reste en place jusqu'à la fin : c'est lui qui arrête ses agents.
+2. **Les projets un par un**, en commençant par un projet simple, sans routine ni publication, pour essayer la bascule à petit risque. Pour chacun, le § 4 : l'agent sortant range, **arrête ses routines** ; l'agent entrant reprend. Un seul agent à la fois sur un projet, et surtout sur un compte qui publie.
+3. **Mettre l'agent sortant en pause, et l'écrire.** Si l'ancien outil n'a pas de statut « en pause », la pause est l'absence de routine et de message en attente, notée dans sa fiche et dans le registre.
+4. **Les accès, projet par projet.** Les accès de l'agent sortant (comptes de site, réseaux sociaux, jetons) sont repris ou changés par le propriétaire avant que l'agent entrant n'en reçoive. Le tableau des prérequis du projet dit lesquels ; les valeurs restent hors du dépôt.
+5. **L'ancien coordinateur en dernier.** Il trie sa mémoire d'outil comme au § 1 : ce qui est déjà écrit dans le workspace part ; ce qui concerne le propriétaire va dans `USER.md` ; un fait de projet est laissé au nouveau coordinateur. Puis il arrête ses dernières routines.
+6. **Couper l'ancien outil, hors du dépôt** (le propriétaire) : applications et intégrations connectées (dépôt git, messagerie, outils en ligne), licences, abonnements. L'outil peut rester installé pour un autre usage, du moment qu'aucun agent n'y travaille plus dans le workspace.
+7. **L'archive.** `agents/<ancien-outil>/` part dans `archive/<ancien-outil>/`, avec un `README.md` court qui dit **l'état au moment de l'arrêt** : aucune routine active, accès repris, connexions coupées, ce qui reste installé et pourquoi. Les chemins cités dans les anciennes notes ne sont pas réécrits. Une ligne dans `agents/REGISTRE.md` § Archivés et dans `CHANGELOG.md`.
+
+**Contrôle de la bascule** : le § 5 pour chaque projet, et, à la fin, le registre ne cite plus l'ancien outil ailleurs qu'au § Archivés.
