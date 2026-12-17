@@ -50,13 +50,19 @@ Poser les questions de la section « Identité » de `USER.md`, puis remplir le 
 
 ## Mettre à jour depuis une nouvelle version du modèle
 
-Le workspace diverge du modèle dès le premier jour : il n'y a donc **pas de fusion automatique**. Une mise à jour se fait à la main, par le coordinateur, avec l'accord du propriétaire (c'est un changement de cadre).
+Le workspace diverge du modèle dès le premier jour : il n'y a donc **pas de fusion automatique**. Une mise à jour se fait à la main, par le coordinateur, avec l'accord du propriétaire (c'est un changement de cadre). **Une version est une proposition, pas une obligation** (`AGENTS.md` § Version du modèle).
+
+Chaque changement d'une version est décrit en trois parties dans `NOTES-DE-VERSION.md`, pour pouvoir l'appliquer à un workspace qui ne ressemble plus au modèle :
+
+- **Pourquoi** : ce que le changement résout ;
+- **Texte de référence** : le passage tel que le modèle l'écrit désormais, et le fichier où il se trouve ;
+- **Si ce passage a été modifié** : quoi faire quand le propriétaire a déjà réécrit l'endroit concerné (reformuler dans ses mots, garder sa version, ou écarter le changement).
 
 1. Comparer `VERSION` à la dernière version publiée du modèle.
 2. Lire, dans les `NOTES-DE-VERSION.md` de la nouvelle version, **chaque version intermédiaire**. Le numéro dit l'ampleur :
    - **correctif** (0.1.**1**) : formulation, coquille, précision — à reprendre si l'on veut ;
    - **mineure** (0.**2**.0) : une règle, un guide, un module ou un modèle ajouté ou changé — à examiner ;
    - **majeure** (**1**.0.0) : la structure change (dossiers, fichiers renommés) — les notes donnent la marche à suivre.
-3. Pour chaque changement retenu, l'appliquer au fichier concerné du workspace, sans écraser ce que le propriétaire y a écrit. Une règle commune modifiée se reporte ensuite dans les dossiers de projet (`AGENTS.md` § Nouvelles règles).
+3. Pour chaque changement, **demander au propriétaire s'il le reprend**. S'il le reprend : l'appliquer au fichier concerné, sans écraser ce qu'il y a écrit ; si l'endroit a été modifié, suivre la partie « Si ce passage a été modifié ». Ne jamais copier un fichier entier du modèle par-dessus un fichier du workspace. Une règle commune modifiée se reporte ensuite dans les dossiers de projet (`AGENTS.md` § Nouvelles règles).
 4. Remplacer `VERSION` et `NOTES-DE-VERSION.md` par ceux de la nouvelle version.
 5. Une entrée dans `CHANGELOG.md` : « modèle passé de x.y.z à x.y.z », avec ce qui a été repris et ce qui a été écarté.

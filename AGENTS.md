@@ -319,4 +319,10 @@ Ce workspace est parti du modèle **agentic-workspace-fr**, dans la version écr
 - **`CHANGELOG.md`** est le journal **de ce workspace** : ce que le propriétaire et ses agents y changent.
 - **`NOTES-DE-VERSION.md`** est le journal **du modèle** : ce qui change d'une version à l'autre du modèle public. On ne l'édite pas dans son workspace ; on le remplace par celui de la nouvelle version quand on en reprend une.
 
+**Ce workspace appartient à son propriétaire.** Il s'éloigne du modèle dès le premier jour, et c'est voulu : le modèle donne une structure de départ, chacun la remplit et l'adapte à sa façon de travailler.
+
+- **Le modèle ne pousse rien.** Aucune fusion, aucun script de mise à jour, aucun lien git vers le modèle public. Une nouvelle version est une **proposition** : on lit ce qui change, on reprend ce qui sert, on laisse le reste.
+- **Ce que le propriétaire a écrit passe avant le texte du modèle.** Une mise à jour ne remplace jamais un passage qu'il a modifié ; elle se reformule dans ses mots, ou elle s'écarte.
+- **Ne plus suivre le modèle n'est pas une faute.** `VERSION` dit seulement de quelle version le workspace est parti ; `CHANGELOG.md` dit ce qui a été repris et ce qui a été écarté.
+
 Pour reprendre une nouvelle version du modèle : `_guides/01-premier-demarrage.md` § Mettre à jour depuis une nouvelle version du modèle.
