@@ -9,7 +9,7 @@
 >
 > Pour reprendre une nouvelle version dans un workspace existant : `_guides/01-premier-demarrage.md` § Mettre à jour depuis une nouvelle version du modèle.
 
-## 0.4.0 — à dater à la publication
+## 0.4.0 — 17/12/2026
 
 Mineure : **changer d'outil pour tout le workspace**, pas à pas. Le guide d'import savait faire passer un agent d'un outil à un autre ; il dit maintenant comment faire passer toute une équipe, ou un agent seul, sans rien perdre.
 
