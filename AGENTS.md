@@ -22,7 +22,7 @@ Le propriétaire choisit, et change quand il veut. **Les projets ne bougent pas 
 
 - **Dès qu'il y a plusieurs agents, il y a toujours un coordinateur.** Il n'est pas leur chef : il aide à tenir le workspace propre, et il travaille dans les projets qui n'ont pas besoin d'un agent attitré (§ Rôles).
 - **Commencer simple** : un seul agent suffit pour travailler. On passe à 2 ou à 3 projet par projet, le jour où un projet le demande ; un projet peut rester sans agent attitré.
-- **Changer d'outil ou d'agent** : on change la ligne du registre et le dossier de l'outil, `agents/<outil>/`. Le travail est dans les dossiers de projet ; il ne bouge pas.
+- **Changer d'outil ou d'agent** : on change la ligne du registre et le dossier de l'outil, `agents/<outil>/`. Le travail est dans les dossiers de projet ; il ne bouge pas. Pas à pas : `_guides/02-importer-un-agent.md`, § 4 pour un agent, § 6 pour tout un outil.
 
 ## Premier démarrage
 
