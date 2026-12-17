@@ -7,8 +7,13 @@
 ## L'idée
 
 - **Les projets ne dépendent d'aucun outil.** Chaque dossier de projet contient tout ce qu'un agent doit savoir : mission, rôles, règles, état du travail. N'importe quel agent, avec n'importe quel outil, peut le reprendre en ne lisant que ce dossier.
-- **Un coordinateur par outil** (Claude Code, Codex, OpenCode, OpenBot, Hermes, MausBot…). Il installe les agents de son équipe, tient leurs fiches et leurs routines, et veille à ce que les règles communes arrivent dans chaque projet.
-- **Plusieurs agents par projet, un par rôle.** Par exemple un rôle communication et un rôle site web : chacun écrit dans son propre dossier de travail, et ils se transmettent le travail par des fichiers de passage, avec un statut.
+- **Un agent, ou toute une équipe.** Trois façons de travailler, au choix, projet par projet :
+  1. **un seul agent** qui fait tout ;
+  2. **un coordinateur qui met un agent par projet** ;
+  3. **un coordinateur qui met plusieurs agents par projet**, un par rôle (par exemple communication et site web), qui se passent le travail par des fichiers.
+
+  On commence simple et on change quand on veut, sans rien déplacer.
+- **Changer d'outil sans perdre son travail.** Un coordinateur par outil (Claude Code, Codex, OpenCode, OpenBot, Hermes, MausBot…) ; si l'outil change, on change le coordinateur, et les projets restent où ils sont.
 - **Le propriétaire décide.** Les agents sont autonomes dans la tâche confiée ; changer le cadre, publier ou donner un accès reste une décision humaine, écrite.
 - **Rien de sensible dans le dépôt.** Il est lu par des modèles hébergés : les secrets restent dans un coffre, et une règle dit ce qui peut circuler entre agents.
 
@@ -16,7 +21,7 @@
 
 1. Crée ton propre dépôt à partir de ce modèle (bouton **Use this template**), de préférence **privé**.
 2. Clone-le, ouvre ton premier agent à la racine et demande-lui de lire `AGENTS.md`.
-3. Le registre étant vide, il suit `_guides/01-premier-demarrage.md` : ton profil, le coordinateur, ton premier projet.
+3. Le registre étant vide, il suit `_guides/01-premier-demarrage.md` : ton profil, ta façon de travailler, le coordinateur (qui peut rester ton seul agent), ton premier projet.
 4. Tu as déjà des agents ailleurs ? `_guides/02-importer-un-agent.md` les fait basculer dans un projet.
 
 L'outil doit savoir lire et écrire des fichiers et utiliser git. La plupart des agents de code et des assistants de bureau en sont capables ; `AGENTS.md` est la convention d'entrée qu'ils lisent, et des fichiers comme `CLAUDE.md` ou `GEMINI.md` y renvoient.

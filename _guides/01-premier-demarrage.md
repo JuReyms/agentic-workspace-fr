@@ -2,7 +2,7 @@
 
 > 🕓 Modèle agentic-workspace-fr. À relire au premier démarrage.
 
-**S'adresse à : l'agent qui devient le premier coordinateur**, et au propriétaire qui l'accompagne. À suivre une seule fois, quand `agents/REGISTRE.md` ne contient encore aucun coordinateur. Compter une session.
+**S'adresse à : l'agent qui devient le premier coordinateur**, et au propriétaire qui l'accompagne. À suivre une seule fois, quand `agents/REGISTRE.md` ne contient encore aucun coordinateur. Compter une session. **Cet agent peut rester le seul** : avec lui, le propriétaire peut déjà travailler dans tous ses projets.
 
 Le coordinateur **propose et écrit** ; le propriétaire **choisit et valide**. Chaque étape qui demande une réponse du propriétaire se pose comme une question courte, une à la fois.
 
@@ -19,6 +19,7 @@ Poser les questions de la section « Identité » de `USER.md`, puis remplir le 
 
 ## 3. Le coordinateur — `agents/`
 
+0. **Présenter les trois façons de travailler** (`AGENTS.md` § Trois façons de travailler) et noter le choix du propriétaire en tête de `agents/REGISTRE.md`. Proposer de commencer avec un seul agent : on passe à un agent par projet, ou à plusieurs, plus tard et sans rien déplacer.
 1. **Le propriétaire choisit le nom de l'outil** (nom court, en minuscules) **et le nom du coordinateur.** Rien ne s'écrit avant.
 2. Copier `agents/_modele-outil/` en `agents/<outil>/`, puis remplir `README.md` (coordinateur, délégation, identité) et `outil.md` (ce que l'outil sait faire).
 3. Créer la fiche du coordinateur à partir de `_modele-fiche-agent.md`.
@@ -35,7 +36,7 @@ Poser les questions de la section « Identité » de `USER.md`, puis remplir le 
 
 1. Le propriétaire nomme un projet et sa catégorie (les catégories sont libres : `pro/`, `perso/`, `asso/`…).
 2. Copier `projects/_modele/` en `projects/<catégorie>/<projet>/` et remplir son `AGENTS.md` avec le propriétaire : mission, rôles, sources de vérité, limites, prérequis (`projects/AGENTS.md` § Ce que doit préciser le `AGENTS.md` du projet).
-3. **Un projet n'a pas forcément d'agent.** S'il en faut un, suivre `projects/AGENTS.md` § Mettre un agent sur un projet ; s'il en existe déjà un ailleurs, `_guides/02-importer-un-agent.md`.
+3. **Un projet n'a pas forcément d'agent.** Avec un seul agent, le coordinateur y travaille lui-même, avec les règles du dossier : rien d'autre à faire. S'il faut un agent attitré, suivre `projects/AGENTS.md` § Mettre un agent sur un projet ; s'il en existe déjà un ailleurs, `_guides/02-importer-un-agent.md`.
 4. Ajouter la ligne du projet dans `ETAT-DES-PROJETS.md`.
 
 ## 6. Clôture

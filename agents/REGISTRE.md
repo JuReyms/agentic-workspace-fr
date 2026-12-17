@@ -4,6 +4,8 @@
 
 **Le modèle** : un coordinateur par outil, chaque agent dans son dossier de projet, et dans ce dossier tout ce qu'il faut pour travailler. Chaque coordinateur tient son propre dossier sous `agents/`. Si un outil disparaît, son dossier part à l'archive ; les projets ne bougent pas.
 
+**Façon de travailler** (`AGENTS.md` § Trois façons de travailler) : _(1. un seul agent / 2. un agent par projet / 3. plusieurs agents par projet ; elle peut varier d'un projet à l'autre)_.
+
 ## Coordinateurs — un par outil
 
 | Outil | Coordinateur | Dossier (équipe, délégation, fiches, routines) | Depuis |
@@ -21,7 +23,7 @@ Une ligne par rôle tenu. Un projet à un seul agent a une seule ligne ; un proj
 |---|---|---|---|---|---|
 | _(`projects/<catégorie>/<projet>/`)_ | _(par exemple `communication`)_ | _(nom)_ | _(outil)_ | _(nom ou —)_ | _(JJ/MM/AAAA)_ |
 
-Les projets sans agent attitré n'y figurent pas : le propriétaire, ou un coordinateur à sa demande, y travaille avec les règles du dossier.
+Les projets sans agent attitré n'y figurent pas : le propriétaire, ou un coordinateur à sa demande, y travaille avec les règles du dossier. **Avec un seul agent, c'est le cas de tous les projets** : ce tableau reste vide.
 
 ## Règles du registre
 

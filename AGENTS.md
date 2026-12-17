@@ -10,9 +10,23 @@ Espace de travail à long terme d'**un propriétaire**, synchronisé par git ent
 
 **Ce fichier ne nomme ni agent, ni outil, ni modèle.** Il parle de rôles et de situations. Qui tient quel rôle est écrit dans **`agents/REGISTRE.md`** ; ce qui est propre à un outil est écrit dans **le dossier de son coordinateur, `agents/<outil>/`** ; l'identité de chaque agent est écrite dans sa fiche `agents/<outil>/<agent>.md`, et son métier dans le dossier de son projet. Quand un agent ou un outil change, on modifie ces fichiers-là, pas celui-ci.
 
+## Trois façons de travailler
+
+Le propriétaire choisit, et change quand il veut. **Les projets ne bougent pas d'une façon à l'autre** : seul `agents/REGISTRE.md` change.
+
+| Façon de travailler | Qui fait quoi | Dans le registre |
+|---|---|---|
+| **1. Un seul agent** | Un agent fait tout : il tient le workspace (rôle de coordinateur) et travaille dans chaque projet. | Une ligne de coordinateur ; aucun agent de projet. Les projets sont « sans agent attitré » : le coordinateur y travaille avec les règles de chaque dossier. |
+| **2. Un agent par projet** | Le coordinateur tient le workspace et met un agent dans chaque projet qui en a besoin. | La ligne du coordinateur, et une ligne par projet tenu. |
+| **3. Plusieurs agents par projet** | Le coordinateur met dans un projet un agent par rôle (par exemple communication et site web) ; ils se passent le travail par des fichiers (§ Projets à plusieurs agents). | Une ligne par rôle tenu. |
+
+- **Dès qu'il y a plusieurs agents, il y a toujours un coordinateur.** Il n'est pas leur chef : il aide à tenir le workspace propre, et il travaille dans les projets qui n'ont pas besoin d'un agent attitré (§ Rôles).
+- **Commencer simple** : un seul agent suffit pour travailler. On passe à 2 ou à 3 projet par projet, le jour où un projet le demande ; un projet peut rester sans agent attitré.
+- **Changer d'outil ou d'agent** : on change la ligne du registre et le dossier de l'outil, `agents/<outil>/`. Le travail est dans les dossiers de projet ; il ne bouge pas.
+
 ## Premier démarrage
 
-**Si `agents/REGISTRE.md` ne contient encore aucun coordinateur**, ce workspace vient d'être créé : suis `_guides/01-premier-demarrage.md` avant tout le reste. Il installe le propriétaire, le premier coordinateur et le premier projet. Pour reprendre des agents qui travaillaient ailleurs, le guide `_guides/02-importer-un-agent.md` prend le relais.
+**Si `agents/REGISTRE.md` ne contient encore aucun coordinateur**, ce workspace vient d'être créé : suis `_guides/01-premier-demarrage.md` avant tout le reste. Il installe le propriétaire, le premier coordinateur (qui peut rester le seul agent, § Trois façons de travailler) et le premier projet. Pour reprendre des agents qui travaillaient ailleurs, le guide `_guides/02-importer-un-agent.md` prend le relais.
 
 ## Démarrage — à la racine, dans cet ordre
 
@@ -33,7 +47,7 @@ Les fichiers d'entrée propres à un outil (`CLAUDE.md`, `GEMINI.md`, et leurs �
 Le workspace appartient au **propriétaire**. Les agents y collaborent avec des outils, des emplacements et des capacités différents. **Aucun rôle ne donne d'autorité au-delà de ce qui est écrit ici** ; la décision suit le § Périmètre de décision.
 
 - **Propriétaire** : la personne qui détient le workspace. Elle décide du cadre, des contenus, des accès et des publications. Son profil est dans `USER.md`.
-- **Coordinateur d'équipe** : coordonne les agents de son équipe (fiches, routines, mise en place, revue) dans les limites de sa délégation. « Le chef » ou « le responsable » désigne ce rôle, et seulement pour son équipe.
+- **Coordinateur** : **celui qui aide, pas le chef des agents.** Il tient le workspace propre (registre, structure, règles reprises dans les projets), met en place les agents de son équipe et les aide (fiches, routines, revue), dans les limites de sa délégation. Il travaille aussi dans les projets qui n'ont pas besoin d'un agent attitré. Il ne décide pas à la place des agents dans leur projet : le propriétaire décide (§ Périmètre de décision).
 - **Équipe** : les agents rattachés au coordinateur dans le registre, quel que soit leur outil.
 - **Agent de projet** : tient un ou plusieurs **rôles** dans un dossier de projet (§ Projets à plusieurs agents).
 - **Agent autonome** : en relation directe avec le propriétaire, hors coordination.
